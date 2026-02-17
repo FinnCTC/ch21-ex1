@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|c:\\users\\fmayberry1s\\downloads\\c#\\exstarts\\ch21\\productmaintenance\\productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|c:\\users\\fmayberry1s\\downloads\\c#\\exstarts\\ch21\\productmaintenance\\productmaintenance\\models\\datalayer\\dataaccessclasses\\mmabooksdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\models\\datalayer\\dataaccessclasses\\mmabooksdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|c:\\users\\fmayberry1s\\downloads\\c#\\exstarts\\ch21\\productmaintenance\\productmaintenance\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|c:\\users\\fmayberry1s\\downloads\\c#\\exstarts\\ch21\\productmaintenance\\productmaintenance\\models\\datalayer\\dataaccessclasses\\dataaccessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\models\\datalayer\\dataaccessclasses\\dataaccessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|c:\\users\\fmayberry1s\\downloads\\c#\\exstarts\\ch21\\productmaintenance\\productmaintenance\\models\\datalayer\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\models\\datalayer\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{42380588-B859-4A3E-BB6B-38CA8805A8C8}|ProductMaintenance\\ProductMaintenance.csproj|solutionrelative:productmaintenance\\frmproductmaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmProductMaintenance.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\frmProductMaintenance.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\frmProductMaintenance.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\frmProductMaintenance.cs",
+              "RelativeToolTip": "ProductMaintenance\\frmProductMaintenance.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwHsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T18:25:37.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmProductMaintenance.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\frmProductMaintenance.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\frmProductMaintenance.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\frmProductMaintenance.cs [Design]",
+              "RelativeToolTip": "ProductMaintenance\\frmProductMaintenance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:44:54.247Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MMABooksDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "RelativeToolTip": "ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAcwMMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:41:33.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataAccessException.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\DataAccessException.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\DataAccessException.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\DataAccessException.cs",
+              "RelativeToolTip": "ProductMaintenance\\Models\\DataLayer\\DataAccessClasses\\DataAccessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:41:32.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\App.config",
+              "RelativeDocumentMoniker": "ProductMaintenance\\App.config",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\App.config",
+              "RelativeToolTip": "ProductMaintenance\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-05T18:40:48.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\Models\\DataLayer\\Product.cs",
+              "RelativeDocumentMoniker": "ProductMaintenance\\Models\\DataLayer\\Product.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\C#\\ExStarts\\ch21\\ProductMaintenance\\ProductMaintenance\\Models\\DataLayer\\Product.cs",
+              "RelativeToolTip": "ProductMaintenance\\Models\\DataLayer\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:40:46.055Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
